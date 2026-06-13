@@ -1,0 +1,35 @@
+# Keil MDK build outputs
+MDK-ARM/main/
+MDK-ARM/DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.lst
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.htm
+*.lnp
+*.sct
+*.dep
+
+# Large CMSIS components not used by this project
+Drivers/CMSIS/Lib/
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/NN/
+
+# Local/editor files
+.vscode/
+.idea/
+*.user
+*.bak
+*.backup_*
+*.tmp
+keil_build_log.txt
+
+# Archives and local notes
+*.zip
+*.rar
